@@ -1,0 +1,16 @@
+data/raw/*.csv
+*.pbix
+*.pbit
+*.parquet
+outputs/dashboard/*.csv
+outputs/model/*.csv
+outputs/model/*.json
+outputs/model/*.joblib
+outputs/figures/*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+__pycache__/
+data/raw/
+*.pyc
